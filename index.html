@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+  
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script>
+        tailwind.config = {
+            prefix: 'tw-',
+            corePlugins: {
+                preflight: false,
+            }
+        }
+    </script>
+
+  
+</head>
+<body>
+    <center style = "background-color:rgb(191, 188, 188)";>
+    <style>
+     * {
+    box-sizing: border-box;
+}
+ body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+     box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+}
+
+.top-navbar {
+         width: 100%;
+    background-color: rgba(50, 74, 138, 1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0 5px;
+    margin-bottom: 0;
+
+     
+}
+.top-navbar > .dropdown {
+    position: relative;
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+.top-navbar > .dropdown > a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    white-space: nowrap;
+    font-size: 14px;
+    border-right: 1px solid rgba(0, 0, 0, 0.15);
+}
+.top-navbar a:hover {
+    background-color: rgb(39, 60, 115);
+}
+
+
+.top-navbar .dropdown-content a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 14px;
+    white-space: normal;
+}
+.top-navbar .dropdown:hover .dropdown-content {
+    display: block;
+}
+.top-navbar > .dropdown:last-child .dropdown-content {
+    left: auto;
+    right: 0;
+}
+
+
+
+.dropdown {
+    position: relative;
+}
+
+.top-navbar .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: rgb(55, 80, 150);
+    min-width: 220px;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+}
+
+.top-navbar .dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.top-navbar .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.top-navbar a:hover {
+    background-color: rgba(50, 74, 138, 1);
+}
+</style>
+<nav class="top-navbar">
+
+    <div class="dropdown">
+        <a href="#">HOME ˅ </a>
+        <div class="dropdown-content">
+            <a href="https://www.skit.ac.in/">
+               About SKIT
+            </a>
+            <a href="https://www.skit.ac.in/home/our-inspiration.html">Our Inspiration</a>
+            <a href="https://www.skit.ac.in/home/board-of-governance.html">Board of Governance</a>
+            <a href="https://www.skit.ac.in/home/message.html">Message</a>
+            <a href = "https://www.skit.ac.in/home/vision-mission.html">Vision , Mission & Quality Policy</a>
+            <a href = "https://www.skit.ac.in/home/institute-s-organogram.html">Institute Organogram</a>
+            <a href = "https://www.skit.ac.in/home/academic-council-autonomous.html">Academic Council (Autonomous)</a>
+            <a href = "https://www.skit.ac.in/home/academic-management-council.html">Academic & Management Council</a>
+            <a href = "https://www.skit.ac.in/home/iqac.html">IQAC</a>
+            <a href = "https://www.skit.ac.in/images/policy.pdf">Policy of the Institute</a>
+            <a href = "https://www.skit.ac.in/home/perspective-plan.html">Perspective Plan</a>
+            <a href = "https://www.skit.ac.in/images/Value-Ethics-Code_of_conduct.pdf">Value , Ethics & Code of Conduct</a>
+            <a href = "https://www.skit.ac.in/home/social-responsibility-gramothan.html">Social Responsibility & Gramothan</a>
+            <a href = "https://www.skit.ac.in/home/award-recognition.html">Awards & Recognitions</a>
+            <a href = "https://www.skit.ac.in/images/Best-Practices.pdf">Best Practices</a>
+
+        </div>
+    </div>
+
+    
+    <div class ="dropdown">
+    
+         <a href = "#">ACADEMICS ˅</a>
+         <div class = "dropdown-content">
+            <a href = "https://www.skit.ac.in/academics/autonomous.html">Autonomous</a>
+            <a href = "https://www.skit.ac.in/academics/programmes-offered.html">Programmes</a>
+            <a href = "https://www.skit.ac.in/academics/academic-calander.html">Academic Calendar</a>
+            <a href = "https://www.skit.ac.in/academics/syllabus.html">Syllabus</a>
+            <a href = "https://www.skit.ac.in/academics/academic-tie-ups.html">MOUs & Collaborations</a>
+            <a href = "https://www.skit.ac.in/academics/e-slate.html">E-Slate</a>
+         </div>
+         </div>
+  <div class="dropdown">
+        <a href="#">RESEARCH ˅ </a>
+        <div class="dropdown-content">
+            <a href = "https://www.skit.ac.in/research/research-project.html">Research Projects</a>
+            <a href ="https://www.skit.ac.in/research/phd-supervisors.html">PhD Supervisors</a>
+                <div class="nested-dropdown">
+
+            <a href = "#">Centers of Excellence  ˅ </a>
+     <div class="nested-content">
+                <a href="https://www.skit.ac.in/research/centers-of-excellence/coe-in-transportation-engineering.html"> . Transportation Engineering</a>
+                <a href="https://www.skit.ac.in/research/centers-of-excellence/coe-in-iot.html">. Internet of Things (IoT)</a>
+                <a href="https://www.skit.ac.in/research/centers-of-excellence/antena-microwave-and-rf-engineering.html">. Antenna, Microwave and RF Engineering</a>
+                <a href="https://www.skit.ac.in/research/centers-of-excellence/artificial-intelligence.html">. Artificial Intelligence & Machine Learning</a>
+            </div>
+
+        </div>
+     <a href = "https://www.skit.ac.in/research/patents.html">Patients</a>
+
+ <a href = "https://www.skit.ac.in/research/publications.html">Publications</a>
+ <a href = "http://ijskit.org/">SKIT Research Journal</a>
+ <a href = "https://www.skit.ac.in/research/research-events.html">Research Events</a>
+ </div></div>
+   <div class="dropdown">
+        <a href="#">ADMISSIONS ˅ </a>
+        <div class="dropdown-content">
+            <a href = "https://www.skit.ac.in/admissions/b-tech-i-year.html">B.Tech I Year</a>
+            <a href = "https://www.skit.ac.in/admissions/b-tech-ii-year.html">B.Tech II Year(Lateral Entry)</a>
+            <a href = "https://www.skit.ac.in/admissions/m-tech.html">M.Tech</a>
+            <a href = "https://www.skit.ac.in/admissions/m-b-a.html">MBA</a>
+            <a href = "https://www.skit.ac.in/admissions/m-b-a-lateral-entry.html">MBA (Lateral Entry)</a>
+            <a href = "https://www.skit.ac.in/admissions/ph-d.html">Ph.D.</a>
+            <a href = "https://www.skit.ac.in/admissions/hostel-facility.html">Hostel Facility</a>
+            <a href = "https://www.skit.ac.in/admissions/education-loan.html">Education Loan</a>
+            <a href = "https://www.skit.ac.in/admissions/frequently-asked-queries.html">FAQs-Admission</a>
+            <a href = "https://www.skit.ac.in/admissions/faqs-hostel.html">FAQs-Hostel</a>
+            <a href = "https://www.skit.ac.in/admissions/infrastructure.html">Infrastructure</a>
+            <a href = "https://www.skit.ac.in/admissions/branch-change-process.html">Branch Year(2nd Year)</a>
+            <a href = "https://www.skit.ac.in/admissions/internal-sliding-first-year.html">Internal Sliding(1st Year)</a>
+            </div>
+            </div>
+            <div class = "dropdown">
+                <a href = "#">NAAC  ˅ </a>
+                <div class = "dropdown-content">
+                    <a href = "https://www.skit.ac.in/naac/naac-certificate.html">NAAC Certificate</a>
+                    <a href = "https://www.skit.ac.in/naac/aqar.html">AQAR</a>
+                    <A href = "https://www.skit.ac.in/images/Undertaking.pdf">Undertaking</A>
+                    <a href = "https://www.skit.ac.in/images/IIQA.pdf">IIQA</a>
+                    <a href = "https://www.skit.ac.in/images/SSR_after_DVV.pdf">SSR</a>
+                    <a href = "https://www.skit.ac.in/naac/dvv.html">DVV</a>
+                    <a href = "https://www.skit.ac.in/home/iqac.html">IQAC</a>
+                </div>
+            </div>
+            <div class = "dropdown">
+                <a href = "#">ACCREDITATION & APPROVAL  ˅ </a>
+                <div class = "dropdown-content">
+                    <a href = "https://www.skit.ac.in/important-links/aicte-approval.html">AICTE Approval</a>
+                    <a href = "https://www.skit.ac.in/important-links/rtu-affiliation-letter.html">RTU Affiliation Letter</a>
+                    <div class="nested-dropdown">
+                         <a href = "#">Accreditation   ˅ </a>
+
+     <div class="nested-content">
+        <a href = "https://www.skit.ac.in/important-links/accreditation/nba-accreditation-details.html">. NBA Accreditation</a>
+        <a href = "https://www.skit.ac.in/important-links/accreditation/naac-certificate.html">. NAAC Certificate</a>
+
+                </div> </div>
+               <div class="nested-dropdown">
+                <a href = "#">Ranking  ˅ </a>
+                <div class = "nested-content">
+                    <a href = "https://www.skit.ac.in/important-links/ranking/nirf.html">. NIRF</a>
+                    <a href = "https://www.skit.ac.in/ARI-C-25123.pdf">. ARIIA 2020 Report</a>
+                </div>
+               </div>   
+              <div class="nested-dropdown">
+                <a href = "#">Minutes of Meetings  ˅ </a>
+                 <div class = "nested-content">
+                    <a href = "https://www.skit.ac.in/important-links/minute-of-meetings/board-of-governors.html">. Board of Governors</a>
+                    <a href = "https://www.skit.ac.in/important-links/minute-of-meetings/academic-management-council.html">. Academic & Management Council</a>
+
+                 </div> 
+
+
+               </div>
+                <div class="nested-dropdown">
+                    <a href="#">Mandatory Disclosure  ˅ </a>
+                    <div class = "nested-content">
+                        <a href = "https://www.skit.ac.in/important-links/mandatory-disclosure/aishe.html">. AISHE</a>
+                        <a href = "https://www.skit.ac.in/important-links/mandatory-disclosure/accounts.html">. Audit Statements</a>
+                        <a href = "https://www.skit.ac.in/important-links/mandatory-disclosure/aicte.html">. AICTE</a>
+                    </div>
+
+
+                </div>
+                <a href = "https://www.skit.ac.in/important-links/aicte-reports.html">AICTE Reports</a>
+                <a href = "https://erp.skit.ac.in/">ERP</a>
+                <a href = "https://www.skit.ac.in/important-links/student-faculty-feedback.html">Student Faculty Feedback</a>
+                </div>
+                </div>
+                <div class ="dropdown">
+                    <a href = "#">CONTACT US  ˅  </a>
+                    <div class = "dropdown-content">
+                        <a href = "https://www.skit.ac.in/contact-us.html">Write to Us</a>
+                        <a href = "https://www.skit.ac.in/contact-us/how-to-reach.html">How to Reach</a>
+                        <a href = "https://www.google.com/maps/dir//Swami+Keshvanand+Institute+of+Technology,+Management+and+Gramothan+(SKIT+Jaipur),+Ram+Nagariya+Rd,+Shivam+Nagar,+Jagatpura,+Jaipur,+Rajasthan+302017/@26.8195003,75.8619861,16z/data=!4m9!4m8!1m0!1m5!1m1!1s0x396db770070b115f:0x6f306afd08a3e737!2m2!1d75.866787!2d26.8230484!3e0">Google Map - Directions</a>
+                        <a href = "https://www.skit.ac.in/contact-us/careers.html">Careers</a>
+                        <a href = "https://www.skit.ac.in/contact-us/login.html">Login</a>
+                    </div>
+                    </div>
+                    <div class = "dropdown">
+                        <a href = "#">FEEDBACK  ˅ </a>
+                        <div class = "dropdown-content">
+                           <div class="nested-dropdown">
+                            <a href = "#">Sumbission  ˅  </a>
+                            <div class = "nested-content">
+                                <a href = "https://erp.skit.ac.in/">. Student</a>
+                                <a href = "https://erp.skit.ac.in/">. Faculty</a>
+                                <a href = "https://forms.gle/CXp7voJkCtgAaXhz8">. Parents</a>
+                                <a href = "https://alumni.skit.ac.in/">. Alumni</a>
+                                <a href = "https://forms.gle/Hs7RWqggxkHrJwMZ7">. Employer</a>
+                            </div>
+                           </div>
+                           <div class = "nested-dropdown">
+                            <a href = "#">Analysis  ˅  </a>
+                            <div class = "nested-content">
+                                <a href = "https://www.skit.ac.in/images/Student_Feedback_analysis_2022-23.pdf">. Student</a>
+                                <a href = "https://www.skit.ac.in/images/Faculty_Feedback_Analysis.pdf">. Faculty</a>
+                                <a href = "https://www.skit.ac.in/images/Parents_Feedback_Analysis.pdf">. Parents</a>
+                                <a href = "https://www.skit.ac.in/images/Alumni_Feedback_Analysis.pdf">. Alumni</a>
+                                <a href = "https://www.skit.ac.in/images/Employer_Feedback_Analysis.pdf">. Employer</a>
+                            </div>
+                           </div>
+                           <div class = "nested-dropdown">
+                            <a href = "#">Action taken  ˅ </a>
+                            <div class = "nested-content">
+                                <a href = "https://www.skit.ac.in/images/Action_Taken_2024-25.pdf">. Action Taken 2024-2025</a>
+                            </div>
+                        </div>
+                        </div>
+                      
+
+    
+</nav>
+
+
+
+<img src="https://www.skit.ac.in/images/headers/skit_logo.png" alt="skit image" align="left">
+
+<img src="https://www.skit.ac.in/images/headers/swamiji_photo.png" alt="pic" align="right">
+
+<div class="header"> 
+    
+<div class="header">
+
+    <h1>Swami Keshvanand Institute of Technology,</h1>
+    <h2>Management & Gramothan, Jaipur</h2>
+ <h3>
+        (An Autonomous Institute Affiliated to Rajasthan Technical University, Kota)
+    </h3>
+
+</div>
+
+<sub style="color: green;">
+ <a style="color: green;"
+href="https://www.skit.ac.in/images/pdf/RTU_QIV_Rankings_awarded_for_AY_2023-24.pdf">
+    SKIT has been ranked no. 1 in Engineering Program in Rajasthan consecutively for the 7th year (2017-18 to 2023-24) by RTU, Kota
+</a>
+</sub>
+<br>
+
+<div class="info-row" style="display: flex; justify-content: space-around; align-items: center; flex-direction: row;">
+
+    <sub>College Code REAP: 1031, RMAP: 302</sub>
+
+    <strong style="color: green; opacity: 0.6; text-shadow: 1px 1px 1px #aaa; filter: blur(0.3px);">
+        Creating Winners for Life....
+    </strong>
+
+    <span>
+        ☎ Admission Helpline: 8505003008
+    </span>
+   <a href="https://erp.skit.ac.in/admission_enquiry">
+    <img src="https://www.skit.ac.in/images/enquiry.png"
+         alt="Admission Enquiry"
+         width="110"
+         height="45">
+</a>
+</div>
+
+<hr style="border: 1px solid black; margin-bottom: 2px; margin-top: 2px;">
+
+ <sub style="
+    color: red;
+    animation: blink 1s infinite;
+">
+    Admission Cell Timings: 8am-5pm (all working days) | 9am-4pm (Sunday) | <span style = "color: blue;" >B.Tech Admission Open, click here</span>
+</sub>
+
+<style>
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+</style>
+</center>
+<style>
+   * {
+    box-sizing: border-box;
+}
+ body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.header {
+    width: 100%;
+}
+
+.navbar {
+      width: 100%;
+    max-width: 100%;
+    background-color: rgb(148, 42, 37, 1);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 8px;
+}
+.navbar > .dropdown {
+    position: relative;
+    flex: 0 1 auto;
+}
+.navbar > .dropdown > a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    font-size: 14px;
+ border-right: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    font-size: 15px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color:rgb(148, 42, 37, 1);
+    min-width: 220px;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.navbar a:hover {
+    background-color: rgb(148, 42, 37, 1);
+
+}
+</style>
+
+<nav class="navbar">
+
+    <div class="dropdown">
+        <a href="#">Departments ˅ </a>
+        <div class="dropdown-content">
+            <a href="https://www.skit.ac.in/departments/basic-sciences-and-humanities.html">
+                Basic Sciences and Humanities
+            </a>
+            <a href="https://www.skit.ac.in/departments/ce-menu.html">Civil Engineering</a>
+            <a href="https://www.skit.ac.in/departments/computer-science-engineering.html">Computer Science & Engineering</a>
+            <a href="https://www.skit.ac.in/departments/electronics-and-communication-engineering.html">Electronics and Communication Engineering</a>
+            <a href = "https://www.skit.ac.in/departments/electrical-engineering.html">Electrical Engineering</a>
+            <a href = "https://www.skit.ac.in/departments/information-technology.html">Information Technology</a>
+            <a href = "https://www.skit.ac.in/departments/mechanical-engineering.html">Mechanical Engineering</a>
+            <a href = "https://www.skit.ac.in/departments/management-studies.html">Management Studies</a>
+        </div>
+    </div>
+
+    
+    
+    
+         <a href = "https://www.skit.ac.in/examination-cell.html">Examination Cell</a>
+  <div class="dropdown">
+        <a href="#">Institute Initiatives ˅ </a>
+        <div class="dropdown-content">
+            <a href = "https://www.skit.ac.in/techno-incubation-centre/srijan.html">Incubation center</a>
+            <a href ="https://www.skit.ac.in/techno-incubation-centre/e-cell.html">E-Cell</a>
+            <a href = "https://www.skit.ac.in/techno-incubation-centre/universal-human-values-uhv.html">Universal Human Values</a>
+            <a href = "https://www.skit.ac.in/techno-incubation-centre/e-yantra.html">E-Yantra</a>
+            <a href = "https://www.skit.ac.in/techno-incubation-centre/ipr-cell.html">IPR Cell</a>
+            <a href ="https://www.skit.ac.in/techno-incubation-centre/idea-lab.html">Idea Lab </a>
+            <a href = "https://www.skit.ac.in/techno-incubation-centre/sdg-cell.html">SDG Cell</a>
+                 </div>
+    </div>
+     <a href = "https://www.skit.ac.in/training-placement.html">T&P Cell </a>
+
+ <a href = "https://www.skit.ac.in/library.html">Library</a>
+   <div class="dropdown">
+        <a href="#">Student Corner ˅ </a>
+        <div class="dropdown-content">
+            <a href = "https://www.skit.ac.in/student-corner/wall-of-fame.html">Wall of Fame</a>
+            <a href = "https://www.skit.ac.in/noticess.html">Notices</a>
+            <a href = "https://www.skit.ac.in/student-corner/student-chapters.html">Student Chapters</a>
+            <a href = "https://www.skit.ac.in/student-corner/students-s-life.html">Student Clubs</a>
+            <a href = "https://www.skit.ac.in/student-corner/skit-times.html">SKIT Times</a>
+            <a href = "https://www.skit.ac.in/student-corner/scholarships.html">Scholarships</a>
+            <a href = "https://www.skit.ac.in/student-corner/conveyance-facility.html">Conveyance Facility</a>
+            <a href = "https://www.skit.ac.in/student-corner/grievance-student.html">Grievance Redressal</a>
+            <a href = "https://www.skit.ac.in/student-corner/anti-ragging.html">Anti-Ragging</a>
+            </div>
+            </div>
+            <a href = "https://alumni.skit.ac.in/">Alumni Corner</a>
+    <a href="https://erp.skit.ac.in/payments">Online Payments</a>
+
+</nav>
+
+ <div style = "background-color:rgb(231, 226, 226)";>
+
+   
+<style>
+   
+.library-heading {
+    display: inline-block;
+    background-color: white;
+    border: 1px solid #263746;
+    border-radius: 7px;
+    padding: 5px 20px;
+
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    font-weight: normal;
+    color: #263746;
+
+    margin: 0 0 15px 0;
+    line-height: normal;
+    box-sizing: border-box;
+    text-align: left;
+
+    max-width: 100%;
+    margin-top: 8px !important;
+    margin-bottom: 0px !important;
+  
+}
+
+</style>
+<div class="library-heading">
+    Gyandan Resource Centre (Central Library)
+</div>
+<style>
+   .library-text {
+    margin-top: 0px !important;
+}
+</style>
+
+
+<div class="tw-grid tw-grid-cols-[minmax(0,1.2fr)_1px_minmax(0,0.8fr)] tw-gap-6 tw-items-stretch">
+    
+
+    <div class="tw-min-w-0 tw-pr-3">
+      
+        <p>
+            <b>Gyandan Resource Centre</b>, the Central Library of SKIT has fully equipped infrastructure with all modern facilities established in a sprawling 975 square meter area. It consists of more than 45393 volumes with 14428 national and international titles, 1938 e-books and more than 18000 video lectures. At present, the library is subscribing to more than 845 reputed national and international journals in the field of Engineering and Management. The library operations are fully automated by using LIBSYS software. The library hosts an array of volumes of CD-ROM database, audio-visual material, online video lectures & tutorials coupled with an easy access to e-journals.
+        </p>
+
+        <p>
+            The Central Library also boasts of a highly technological aid of the Digital Library Facility throughout the intranet network of the institute along with a dedicated digital library with 22 hi-tech multimedia terminals.
+        </p>
+
+        <p>
+            In addition to this, Online Public Access Catalogue (OPAC) facilities are also provided to all the users.
+        </p>
+
+        <p>
+            The Library offers inter-library loan service to its users for the books and periodicals & other reading material currently not available in the institute Library by procuring them from other libraries through DELNET (Developing Library Network).
+        </p>
+
+    </div>
+
+    <div class="tw-w-px tw-bg-gray-300"></div>
+
+
+    <div class="tw-min-w-0 tw-flex tw-flex-col tw-items-center tw-gap-2">
+
+        <a href="https://www.skit.ac.in/information/SKIT_Brochure.pdf" target="_blank" class="digital-link tw-w-full tw-max-w-[340px]">
+            <img class="tw-w-full tw-block" src="https://www.skit.ac.in/images/Prospectus.jpg" alt="Prospectus">
+        </a>
+
+        <a href="https://www.skit.ac.in/information/SKIT_Brochure.pdf" target="_blank" class="digital-link tw-w-full tw-max-w-[340px]">
+            <img class="tw-w-full tw-block" src="https://www.skit.ac.in/images/antiragging.jpg" alt="Anti-ragging">
+        </a>
+
+        <a href="https://www.skit.ac.in/skit-campus-documentary.html" target="_blank" class="digital-link tw-w-full tw-max-w-[340px]">
+            <img class="tw-w-full tw-block" src="https://www.skit.ac.in/images/campus-documentary.png" alt="SKIT Campus Documentary">
+        </a>
+
+        <a href="https://www.skit.ac.in/noticess.html" target="_blank" class="digital-link tw-w-full tw-max-w-[340px]">
+            <img class="tw-w-full tw-block" src="https://www.skit.ac.in/images/notices.jpg" alt="Notices">
+        </a>
+
+    </div>
+
+</div>
+
+<div class="tw-mt-8 tw-grid tw-grid-cols-3 tw-gap-4 tw-p-2">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-1.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-2.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-3.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-4.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-6.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-7.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-9.jpg">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-10.JPG">
+
+    <img class="tw-w-full tw-h-[200px] tw-object-cover tw-border-2 tw-border-black"
+         src="https://www.skit.ac.in/images/SKIT/Library-11.JPG">
+
+</div>
+
+<div>
+ <style>
+
+.digital-heading {
+    background: none repeat scroll 0 0 #fff;
+    border-left: 5px solid #1c2f46;
+    box-shadow: 1px 1px 6px -2px;
+    color: #1c2f46;
+    display: table;
+    font-family: Segoe UI;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 10px 0;
+    padding: 7px;
+}
+
+ </style>
+ 
+<div class="digital-heading">
+    Following services are available through the Digital Library website
+</div>
+<style>
+
+ol {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.7;
+    padding-left: 38px;
+    margin-top: 10px;
+    background-color:rgb(231, 226, 226);
+
+}
+
+</style>
+   
+<ol>
+    <li>Access to ELSEVIER e-resources</li>
+    <li>Access to Springer e-resources</li>
+    <li>NPTEL Video Lectures</li>
+    <li>CD-ROM Database</li>
+    <li>Open Access Resources</li>
+    <li>OPAC</li>
+    <li>University papers</li>
+    <li>Faculty publications</li>
+    <li>DELNET resource sharing facility</li>
+    <li>SKIT Institutional Digital Repository</li>
+    <li>eBooks</li>
+</ol>
+<style>
+
+   .digital-link {
+    display: block;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.digital-link img {
+    display: block;
+    width: 313px;
+    height: auto;
+}
+
+
+footer {
+    margin-top: 0;
+} </style>
+
+<div>
+<a href="https://digilib.skit.ac.in/" target="_blank" class="digital-link tw-block tw-w-fit tw-m-0 tw-p-0">
+    <img
+        src="https://www.skit.ac.in/images/visitdl.jpg"
+        alt="Visit Digital Library"
+        class="tw-block tw-m-0 tw-p-0">
+</a>
+</div>
+<br>
+
+<footer class="tw-block tw-w-full tw-m-0 tw-p-0">
+    
+    <div class="tw-w-full tw-text-white tw-text-center tw-py-5"
+         style="background-image: url('https://www.skit.ac.in/templates/skittemplate/css/img/social-bg.png'); background-repeat: repeat; background-position: top left;">
+
+        <h2 class="tw-m-0 tw-mb-3 tw-text-2xl tw-font-semibold">
+            Be Sure to Connect with us
+        </h2>
+
+        
+        <div class="tw-flex tw-justify-center tw-items-center tw-gap-1">
+
+            <a href="https://www.facebook.com/SKITJAIP" target="_blank"
+               class="tw-bg-[#2867B2] tw-w-10 tw-h-10 tw-flex tw-items-center tw-justify-center">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg"
+                     class="tw-w-6 tw-h-6 tw-invert" alt="Facebook">
+            </a>
+
+            <a href="https://twitter.com/skit_jaipur" target="_blank"
+               class="tw-bg-[#1DA1F2] tw-w-10 tw-h-10 tw-flex tw-items-center tw-justify-center">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/x.svg"
+                     class="tw-w-6 tw-h-6 tw-invert" alt="X">
+            </a>
+
+            <a href="https://www.youtube.com/channel/UCkMtvOxbKCT6WelA6e4-W2A" target="_blank"
+               class="tw-bg-[#FF0000] tw-w-10 tw-h-10 tw-flex tw-items-center tw-justify-center">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg"
+                     class="tw-w-6 tw-h-6 tw-invert" alt="YouTube">
+            </a>
+
+            <a href="https://www.instagram.com/skitjaipurofficial/" target="_blank"
+               class="tw-bg-[#1686A8] tw-w-10 tw-h-10 tw-flex tw-items-center tw-justify-center">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg"
+                     class="tw-w-6 tw-h-6 tw-invert" alt="Instagram">
+            </a>
+
+            <a href="https://www.linkedin.com/school/skit-jaipur/" target="_blank"
+               class="tw-bg-[#0877A9] tw-w-10 tw-h-10 tw-flex tw-items-center tw-justify-center">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg"
+                     class="tw-w-6 tw-h-6 tw-invert" alt="LinkedIn">
+            </a>
+
+        </div>
+
+    </div>
+  
+    <div class="tw-w-full tw-bg-[#982a25] tw-text-white tw-px-6 tw-py-2">
+
+        <div class="tw-flex tw-flex-wrap tw-justify-between tw-items-center tw-text-sm">
+
+            <p class="tw-m-0">
+                All Rights Reserved | Copyright © 2025 - Swami Keshvanand Institute of Technology, Management & Gramothan
+            </p>
+
+            <p class="tw-m-0">
+                Managed by : <span class="tw-text-cyan-300">SKIT</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
